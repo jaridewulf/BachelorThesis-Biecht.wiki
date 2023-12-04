@@ -1,5 +1,24 @@
 # Target Audience
+## Demographics/Geographics
+Age: 12-99+
+Language: Dutch
+Gender: all
+
+## Challenges
+* Finds it hard to find the right organizations when submitting a complaint
+* Feels like their complaint isn't listened to
+* Want feedback once complaint is made
+
+## Preferred channels
+Television and smartphone for news
+
+## Preferred content types
+Television
+Videos
+Social media posts
+
 ## Persona
+![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/02a243e9-3fce-4719-a983-6f64160c0822)
 
 # Research
 ## Primary Research
