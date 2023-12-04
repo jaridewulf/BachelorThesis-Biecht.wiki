@@ -13,7 +13,7 @@ Make sure you have the following software installed on your machine:
 
 ## AWS Account Setup
 
-1. Create an AWS account if you don't have one.
+1. Create an [AWS account](https://aws.amazon.com/) if you don't have one.
 2. Obtain your AWS access keys: `aws_access_key= "AWS_ACCESS_KEY"` and `aws_secret_access_key = "AWS_SECRET_ACCESS_KEY"`.
 
 ## Project Initialization
