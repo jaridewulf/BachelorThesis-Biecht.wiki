@@ -262,7 +262,7 @@ A visual representation of feedback is **projected at the corresponding authorit
 # User Flow
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/f29e58d6-ecb4-4dc3-a3c3-2b57cf38ca0b)
 
-# Mock-Up
+# Design Mock-Up
 ## Phone
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/e03461b1-e66d-40a1-bc07-f5f2cc9bce4f)
 
