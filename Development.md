@@ -70,6 +70,7 @@ For [this project](https://www.instructables.com/Raspberry-Pi-in-Rotary-Phone/) 
 * €1 AWS per phone
 * €20 AWS Hosting
 
+# Used tech
 ## Front-end
 ### Projection
 React was chosen as a framework to help with my front-end. I've used React in plenty of projects and like how I can easily style components in it. You can put the styling, logic and rendering all in one place. It also has a huge community meaning it's easy to find people who have had the same problem as you. Since data will be constantly updated it's also needed to trigger a re-render without re-loading the whole page, which can be done using react.
