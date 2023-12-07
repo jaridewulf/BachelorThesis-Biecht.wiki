@@ -23,48 +23,48 @@ Social media posts
 # Research
 ## Primary Research
 ### Demographics
-#### What is your age?
+> What is your age?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/97d58e0f-a425-4327-94ba-dca108361b10" alt="age" width="50%"/>
 
-#### What is your gender?
+> What is your gender?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/b96f7a04-e7f9-4656-86f0-65c197a3a25c" alt="gender" width="50%"/>
 
 ### Reporting complaints
-#### Have you ever report a complaint in your work environment or your city?
+> Have you ever report a complaint in your work environment or your city?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/17e35325-82a9-4647-b137-0e0f7876cb0e" alt="Have you ever report a complaint in your work environment or your city?" width="50%"/>
 
-#### Why have you never made a complaint?
+> Why have you never made a complaint?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/0818ec05-92d6-4065-aa76-d51433f5b5bf" alt="Why have you never made a complaint?" width="50%"/>
 
-#### How did you make this complaint to your employer or city?
+> How did you make this complaint to your employer or city?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/47c503ee-3cc3-44f4-a3ef-59843e73ee43" alt="How did you make this complaint to your employer or city?" width="50%"/>
 
-#### Do you have a preference of communicating these complaints?
+> Do you have a preference of communicating these complaints?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/b20e529b-6ccd-4c24-8849-06f49d908e86" alt="Do you have a preference of communicating these complaints?" width="50%"/>
 
-#### Do you have the feeling they listened to you?
+> Do you have the feeling they listened to you?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/385640a8-9856-436c-b706-dcc1e4947f60" alt="Do you have the feeling they listened to you?" width="50%"/>
 
 ### Physical reporting point
-#### Would you go to a physical reporting point?
+> Would you go to a physical reporting point?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/35b3b8e9-b5c8-4a19-b07a-832ef6d44842" alt="Physical point 1" width="50%"/>
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/515e7c01-6559-4caa-b929-e6b389c6de70" alt="Physical point 2" width="50%"/>
 
 ### Digital knowledge
-#### How good to you think you digital knowledge is?
+> How good to you think you digital knowledge is?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/400e7bf2-0f7c-4e55-916f-518f678a2646" alt="Digital knowledge" width="50%"/>
 
-#### Which digital devices do you have?
+> Which digital devices do you have?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/327ef9c1-fb5d-4e00-b039-f91bdb6421f6" alt="Amount of devices" width="50%"/>
 
-#### Do you use digital devices in your city hall or organisation?
+> Do you use digital devices in your city hall or organisation?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/9267bad5-826d-4ec7-a152-beb2a9e5f3b8" alt="Devices in organisation" width="50%"/>
 
 ### Anonymity
-#### How comfortable are you to make a complaint in your organisation?
+> How comfortable are you to make a complaint in your organisation?
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/73427d43-0ca0-4ed4-8a41-19540260af1d" alt="Comfortable about complaints" width="50%"/>
 
-#### How important is it that the complaints happen anonymously? 
+> How important is it that the complaints happen anonymously? 
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/ae4c6671-cb5e-4244-883b-96e9593bed11" alt="Importance anonymity" width="50%"/>
 
 ## How do you experience the dynamics of communication regarding complaints within your organization?
