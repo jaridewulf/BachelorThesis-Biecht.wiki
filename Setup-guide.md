@@ -33,7 +33,7 @@ Make sure you have the following software installed on your machine:
     aws_secret_access_key = "YOUR_AWS_SECRET_ACCESS_KEY"
     ```
     ```bash
-    cd terraform
+    cd infrastructure
     terraform init
     terraform apply
     ```
