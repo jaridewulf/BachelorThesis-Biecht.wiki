@@ -13,9 +13,9 @@
 Television and smartphone for news
 
 ## Preferred content types
-Television
-Videos
-Social media posts
+* Television
+* Videos
+* Social media posts
 
 ## Persona
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/02a243e9-3fce-4719-a983-6f64160c0822)
