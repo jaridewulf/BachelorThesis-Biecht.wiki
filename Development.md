@@ -21,4 +21,82 @@ For [this project](https://www.instructables.com/Raspberry-Pi-in-Rotary-Phone/) 
 | **Real-time operation** | **_Suitable for real-time control_**  | **_Provides real-time operation_**     |
 
 ### Motivated Tech Stack
+#### Microcontroller
+**Raspberry Pi (60 to 70 euros)**
+* Processing power
+* Handle variety of tasks
+* Suitable for more complex applications, including processing data and managing user interactions
+#### Backend
+**Node.js (AWS 10 to 20 euros per month)**
+* Lightweight
+* AWS hosting
+   * Scalability
+   * Reliability
+#### Frontend Interface (audio files/complaints)
+**React.js**
+* Pre-existing knowledge of react
+* Larger community
+#### Audio files
+* S3 Buckets (0.02 cents/GB of data):
+* Scalability
+* Durability
+* Cost-effectiveness
+> Pay-as-you-go pricing model
+#### Audio Processing
+**Python with Audio Libraries**
+* Simple tasks
+* Rotary dial and audio in one program
+#### Feedback Visualization
+**React.js**
+* Pre-existing knowledge of react
+* Larger community
+**Beamer (400 to 4000 euro)**
+* On bigger surfaces than a normal screen
+**Raspberry Pi (60 to 70 euros)**
+* Display output
+* Processing power
+* Can easily interact with website and beam
+
 ### Cost Estimate
+#### One-time purchase **€1040**
+* x2 €70 raspberry pi
+* x1 €40 rotary telephone
+* x1 €800 beamer
+* €10-20 Cables and soldering etc.
+* €20 Paint and other items
+* €20 Pedestal
+
+#### Monthly **€21**
+* €1 AWS per phone
+* €20 AWS Hosting
+
+## Front-end
+### Projection
+React was chosen as a framework to help with my front-end. I've used React in plenty of projects and like how I can easily style components in it. You can put the styling, logic and rendering all in one place. It also has a huge community meaning it's easy to find people who have had the same problem as you. Since data will be constantly updated it's also needed to trigger a re-render without re-loading the whole page, which can be done using react.
+
+### Blobs
+For my blobs I tried some packages to help me display my data points and make them curve. I took inspiration from [Blobmaker](https://www.blobmaker.app/). They used D3 radar charts (also known as spider charts). To integrate this into my app I went and looked at some packages I came across chart.js. I tried to implement this but I wasn't able to change my tension.
+
+Then I came across [react-svg-curve](https://github.com/pomber/react-svg-curve) which made me able to easily change the tension points. This way I could display how positive or negative the feedback is. More tense means more negative.
+
+## Back-end
+### [AWS S3](https://aws.amazon.com/s3/)
+To save my audio files I went to look at AWS and their S3 buckets. The pay-as-you-go pricing model means that you won't be paying too much. Setting it up is fairly easy, especially when using Terraform, which makes it a great choice for my project. I've had a pre-existing knowledge of AWS S3 buckets since I've used it for one of my Devine courses (integration 4). 
+
+### [Node.js](https://nodejs.org/)
+I built my API using Node.js, [Express.js](https://expressjs.com/), and [Prisma](https://www.prisma.io/). Node.js handled server-side code, [Express.js](https://expressjs.com/) managed web requests, and [Prisma](https://www.prisma.io/) simplified database interactions. Together, they made the development process straightforward and manageable.
+
+### [Docker](https://www.docker.com/)
+Docker allows me to package my entire application and its dependencies into a container, ensuring consistent behavior across different environments. It provides a consistent development environment. 
+
+## Infrastructure
+### [Terraform](https://www.terraform.io/)
+_Terraform is an infrastructure as code tool that enables you to safely and predictably provision and manage infrastructure in any cloud._ To set up my S3 buckets I've used Terraform, at hindsight this might have been overkill for my project. But it's still a useful skill to understand.
+
+## Raspberry Pi
+### OS
+Currently using Raspberry Pi Imager because the client would like to add a display later on in the process. I've set up SSH keys during the installation which means I don't need to currently hook up a display to it and provide input and read output over the network.
+
+### Python
+The Raspberry Pi uses python. It has easy implementation to read the GPIO pins of the rotary dial I used. Python itself uses more packages to convert the pin data to useable, readable data. The package I've opted to use is [gpiozero](https://gpiozero.readthedocs.io/en/latest/) which works perfectly with the Raspberry Pi 5.
+
