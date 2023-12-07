@@ -67,7 +67,7 @@ Social media posts
 > How important is it that the complaints happen anonymously? 
 <img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/ae4c6671-cb5e-4244-883b-96e9593bed11" alt="Importance anonymity" width="50%"/>
 
-## How do you experience the dynamics of communication regarding complaints within your organization?
+### How do you experience the dynamics of communication regarding complaints within your organization?
 | Answers                                                                                            |
 |----------------------------------------------------------------------------------------------------|
 | It seems to be well received with understanding, but not much is being done yet.                    |
