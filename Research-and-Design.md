@@ -21,6 +21,13 @@ Television and smartphone for news
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/02a243e9-3fce-4719-a983-6f64160c0822)
 
 # Research
+## Brainstorm
+<img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/2f71ea0e-dbce-4df7-9c89-3a49a8914f90" alt="post-its" width="50%"/>
+<img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/86a73df8-a8c4-4cf4-992b-b3a00a42dc3e" alt="words mayor" width="50%"/>
+<img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/33c0cb90-64b9-48e1-a75b-f9ff7536fedb" alt="words inhabitant" width="50%"/>
+<img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/282dcc53-0ece-4d17-836a-1546cea68634" alt="words employer" width="50%"/>
+<img src="https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/345f51d5-c90d-4a6e-b6fa-a16ada29933d" alt="words employee" width="50%"/>
+
 ## Primary Research
 ### Demographics
 > What is your age?
