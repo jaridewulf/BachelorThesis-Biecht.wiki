@@ -102,7 +102,7 @@ Television and smartphone for news
 
 
 ## Secondary Research
-### 1. Meldpunt grensoverschrijdend gedrag
+### 1. Reporting Point for Boundary-Crossing Behavior
    - [Article Link](https://www.demorgen.be/nieuws/vlaams-meldpunt-grensoverschrijdend-gedrag-politiek-prestigeproject-of-noodzakelijke-aanvulling~b365f3f8/)
   
    The article discusses the launch of a reporting point for boundary-crossing behavior by the Flemish government, with various criticisms raised. Minister Zuhal Demir announced the reporting point, which collaborates with the Flemish Institute for Human Rights, aiming to handle reports across various sectors such as education, sports, and culture, covering issues from discrimination to violence and harassment.
@@ -271,4 +271,3 @@ A visual representation of feedback is **projected at the corresponding authorit
 
 ## Dashboard
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/6ad3f98a-f72b-4e96-a618-fc8e240c1443)
-
