@@ -1,8 +1,8 @@
 # Target Audience
 ## Demographics/Geographics
-Age: 12-99+
-Language: Dutch
-Gender: all
+* Age: 12-99+
+* Language: Dutch
+* Gender: all
 
 ## Challenges
 * Finds it hard to find the right organizations when submitting a complaint
