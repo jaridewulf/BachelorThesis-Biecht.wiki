@@ -95,12 +95,134 @@ Social media posts
 
 
 ## Secondary Research
+### 1. Meldpunt grensoverschrijdend gedrag
+   - [Article Link](https://www.demorgen.be/nieuws/vlaams-meldpunt-grensoverschrijdend-gedrag-politiek-prestigeproject-of-noodzakelijke-aanvulling~b365f3f8/)
+  
+   The article discusses the launch of a reporting point for boundary-crossing behavior by the Flemish government, with various criticisms raised. Minister Zuhal Demir announced the reporting point, which collaborates with the Flemish Institute for Human Rights, aiming to handle reports across various sectors such as education, sports, and culture, covering issues from discrimination to violence and harassment.
+
+### 2. People are afraid to complain
+   - [Chapter Link](https://link.springer.com/chapter/10.1007/978-90-313-8646-8_162#Abs1)
+
+   Many care institutions now have a complaints procedure and a complaints committee, a requirement under the Client Complaints Law in the healthcare sector. However, in many institutions, except for hospitals, the complaints committee is rarely used. There are at least three reasons for this. Firstly, many clients are afraid to complain due to their significant dependence on care providers.
+
+   _This information is the only publicly available content; the complete PDF is paid. Still, it is interesting to note that people are afraid to complain._
+
+### 3. Forgiveness in the Workplace - A study on the correlation between forgiving a colleague and the degree of burnout.
+   - [Thesis Link](https://studenttheses.uu.nl/handle/20.500.12932/26128)
+
+   Conflicts are inevitable in the workplace, whether through collaboration or emotions such as jealousy. But how are conflicts dealt with? Forgiveness seems to be a successful strategy in personal life, but much less is known about the consequences of forgiveness in the work context. This research explores the correlation between forgiveness and burnout symptoms, the mediating role of rumination, and the moderating role of motives for forgiveness on the relationship between forgiveness and rumination. The results show a negative relationship between forgiveness and burnout symptoms, mediated by rumination.
+
+   _Putting a reporting point in the workplace can help employees submit their complaints more quickly. The supervisor can then address them and potentially facilitate an open conversation between the two employees, leading to forgiveness._
+
+### 4. EARLY DETECTION OF BURNOUT
+   - [PDF Link](https://werk.belgie.be/sites/default/files/content/publications/NL/BurnOut_Arbeidsarts_COMPLET.pdf) (p 8-11) Obtained from: [Feel Good at Work](https://voeljegoedophetwerk.be/)
+
+### 5. First Aid for More Psychosocial Well-being in SMEs
+   - [PDF Link](https://werk.belgie.be/sites/default/files/nl/modules_pages/publicaties/document/psychosoc%20risico/kmotoolsnl2015.pdf)
+
+   _An employee may not easily admit when it becomes too much. Through confession, they can, and the employer can take that into account. The PDF contains a table with 'what can I do as an employer' for each situation._
+
+### 6. Digital Banks Touring Villages: "Not everyone is up to date with digital skills"
+   - [Article 1](https://www.hln.be/mechelen/digibanken-op-ronde-in-dorpen-niet-iedereen-is-mee-qua-digitale-vaardigheden~a6243ec4/)
+   - [Article 2](https://www.hln.be/roeselare/radio2-digitour-helpt-roeselare-iedereen-mee-te-krijgen-met-de-digitale-sneltrein~a73a3d0f/)
+   - [Article 3](https://www.hln.be/vilvoorde/infopunt-in-administratief-centrum-helpt-inwoners-met-online-diensten-van-stad-digitalisering-omarmen-maar-iedereen-meenemen~a6eb07cd/)
+
+   _There is a massive effort to get everyone on board with digitization._
+
+### 7. Tremelo harshly criticizes its municipal government: poor communication and "money grabbing" around speed controls are hard to stomach
+   - [Article 1](https://www.hln.be/binnenland/tremelo-buist-keihard-zijn-gemeentebestuur-slechte-communicatie-en-geldklopperij-rond-trajectcontroles-liggen-zwaar-op-de-maag~a84a854b/)
+   - [Article 2](https://www.hln.be/herent/herent-bij-de-slechtsten-van-de-klas-in-gemeentetest-vrolijk-word-je-er-niet-van-maar-het-verrast-ons-niet-echt~a4c4268c/)
+
+   _As a mayor, you don't want to be voted the worst municipality. Poor communication is the reason, and that is something that can be addressed with confession. You want to engage in a conversation with the residents._
+
 
 ## Insights
+**Good Understanding but Limited Action:**
+There seems to be an understanding of the problems, but not much is being done to address them.
+It Sometimes Feels Like One-Sided Communication.
+
+**Slow Problem Solving:**
+It takes a long time for concrete solutions to be provided for the raised complaints. Despite understanding and listening, the involved parties seem to revert to old habits after meetings.
+
+**Appreciation for Open Conversations:**
+Situations where open discussions take place, and all parties are heard, are viewed positively.
+
+**Effectiveness of Personal Conversations:**
+Personal conversations are appreciated but sometimes seem ineffective, requiring emails to get attention.
+
+**Importance of Discussability:**
+The ability to make things discussable is positively evaluated.
+
+**Positive Responses to a Constructive Approach:**
+Addressing issues in a positive and constructive manner often does not result in hostile reactions.
+
+**Taken Seriously, but Without Time Pressure:**
+Complaints are taken seriously, but there seems to be no urgency in finding solutions.
+
+**Varying Experiences with Complaint Procedures:**
+Experiences with complaint handling vary, with some organizations actively listening and improving, while others take complaints less seriously.
+
+**Positive Experiences with Confidential Advisors:**
+Having a confidential advisor is viewed positively.
+
+**Different Response Times:**
+Response times vary, with some organizations responding quickly and others taking more time.
+
+**Criticism of Cumbersomeness:**
+Experiences with cumbersome procedures, causing delays in obtaining answers.
+
+**Transparency and Visibility:**
+*Insight:* Respondents value a clear plan of action visible to everyone, indicating a need for transparency in the complaint management process.
+*Implication:* Implementing a transparent system where the steps taken in the complaint management process are visible to all employees can improve communication and increase trust.
+
+**Expansion of Complaint Collection:**
+*Insight:* There is consideration of collecting complaints about supervisors, suggesting existing efforts to gather more practical complaints.
+*Implication:* Expanding complaint collection to include supervisors can provide a broader understanding of challenges at different levels of the organization and help address issues at the managerial level.
+
+**Need for Intermediaries:**
+*Insight:* An intermediary is mentioned as a help to lower the threshold for expressing complaints, especially in a hierarchical structure where it seems challenging to raise concerns to higher levels.
+*Implication:* Naming specific intermediaries within the organization can facilitate communication and provide employees with a familiar point of contact for complaints.
+
+**Digital Knowledge and Communication:**
+*Insight:* The majority of respondents rate their digital knowledge highly.
+*Implication:* Digital communication tools can be effectively utilized in improving the complaint management process, given that employees are generally competent in digital tools.
+
 
 # Goals
+## More people share opinions
+Get more people to express their thoughts and ideas on things that matter in the community.
+
+## Make authorities listen better
+Help authorities understand inhabitants by giving a way for people to share their thoughts.
+
+## Give people more power
+Make people feel heard by letting them share their opinions and know that someone is listening and care about what they have to say.
+
+## Everyone can use it
+Make sure everyone, no matter how old or good with technology, can easily use the system. An onboarding could be used to inform the newer generations on how a rotary phone works.
+
+## Keep making it better
+Keep changing and improving the system based on what people say and new things in technology.
 
 # Concepts
+## Feedback Walls
+Physical walls with whiteboards where employees can write or draw their feedback and concerns. These complaints are converted into text and stored in a database. A smart board is utilized for this purpose.
+
+## Note Wall
+A projected wall where employees can anonymously leave notes. People can digitally leave a note or feedback, which is then projected onto a wall in a public space.
+
+## Whisper Walls
+Specifieke muren in afgelegen ruimtes waar medewerkers anoniem hun zorgen kunnen delen door het fluisteren in een microfoon. Een visuele weergave van de gemoedstoestand wordt op de muur geprojecteerd zonder specifieke identificatie.
+
+
+## Moodful Murals
+Walls with projections that change color based on the emotions anonymously shared by employees via touchpoints.
+
+## Echo Chambers
+Geluiddichte kamers met interactieve schermen waar medewerkers anoniem gesproken emoties kunnen inspreken. Een grafische representatie van de emoties wordt op de muren geprojecteerd.
+
+## VibeTile
+Fysieke booths met diverse materialen die emoties symboliseren, zoals zachte stoffen, ruwe oppervlakken, etc. Medewerkers kunnen anoniem een booth betreden die hun huidige emotie representeert. Een geautomatiseerd systeem registreert de keuzes en creëert een tastbare weergave en projecteert deze op een muur.
 
 # Inspiration
 As inspiration for this project I scoured the Internet for ideas. A lecturer of mine recommended to look at [CAN](https://www.creativeapplications.net/). I found some interesting ideas here. But I didn't limit my scope to this. I went to look at sites I've used, [Instructables](https://www.instructables.com/), Google and even the Raspberry Pi site.
@@ -126,7 +248,20 @@ Another fun project I came across on CAN was [Sinusoidal Noise](https://www.crea
 The telephone on a pedestal was an image provided by my client. This created the whole idea of using a tactile rotary phone to make your choices and further communicate your feelings and intensity of your feedback.
 
 # Concept Abstract
+**FeelBack Point** is an **analog telephone** designed to provide individuals with a direct channel to **express their opinions and sentiments to relevant authorities**. Users navigate through a structured process, choosing a department, expressing their opinion, and indicating its positivity or negativity. The severity of the feedback is measured on a scale of 1 to 9. The telephone system responds with tailored messages based on user input, creating a sense of engagement and acknowledgment. 
+
+A visual representation of feedback is **projected at the corresponding authority**, conveying the **intensity and mood** through shape complexity and color. This concept combines traditional telecommunication with interactive elements, creating a unique platform for **engagement and feedback**.
 
 # User Flow
+![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/f29e58d6-ecb4-4dc3-a3c3-2b57cf38ca0b)
 
-# Sketch and Mock-Up
+# Mock-Up
+## Phone
+![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/e03461b1-e66d-40a1-bc07-f5f2cc9bce4f)
+
+## Projection
+![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/3fbd9a8e-7b52-410b-a056-7fe8cd430375)
+
+## Dashboard
+![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/6ad3f98a-f72b-4e96-a618-fc8e240c1443)
+
