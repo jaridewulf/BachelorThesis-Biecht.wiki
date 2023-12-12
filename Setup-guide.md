@@ -70,6 +70,15 @@ Go to [http://localhost:5433/](http://localhost:5433/) and log in using the deta
 npx prisma db seed
 ```
 
+6. Set .env file (set your variables)
+```bash
+POSTGRES_PASSWORD=YOUR-PASSWORD
+POSTGRES_USER=YOUR-USERNAME
+POSTGRES_DB=YOUR-DB
+DATABASE_URL=postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@localhost:5432/${POSTGRES_DB}
+```
+
+
 [more info](https://github.com/jaridewulf/BachelorThesis-Biecht/blob/main/backend/readme.md)
 
 ## Running Projection Locally
