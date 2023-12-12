@@ -38,9 +38,12 @@ Make sure you have the following software installed on your machine:
     terraform apply
     ```
 ## Running Docker
+Set the .env for docker, be sure to be in the correct folder where your .env is located.
+```bash
+export $(cat .env | sed '/^#/d' | xargs)
+```
 
 To run Docker, navigate to the project root folder and execute the following command:
-
 ```bash
 docker compose up
 ```
@@ -51,31 +54,30 @@ docker compose up
 cd backend
 ```
 
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Run the backend in development mode:
-```bash
-npm run dev
-```
-4. PgAdmin
-
-Go to [http://localhost:5433/](http://localhost:5433/) and log in using the details seen in [docker-compose.yml](https://github.com/jaridewulf/BachelorThesis-Biecht/blob/main/docker-compose.yml).
-
-
-5. For initial data
-```bash
-npx prisma db seed
-```
-
-6. Set .env file (set your variables)
+2. Set .env file (set your variables)
 ```bash
 POSTGRES_PASSWORD=YOUR-PASSWORD
 POSTGRES_USER=YOUR-USERNAME
 POSTGRES_DB=YOUR-DB
 DATABASE_URL=postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@localhost:5432/${POSTGRES_DB}
+```
+
+3. Install dependencies:
+```bash
+npm install
+```
+
+4. Run the backend in development mode:
+```bash
+npm run dev
+```
+5. PgAdmin
+Go to [http://localhost:5433/](http://localhost:5433/) and log in using the details seen in [docker-compose.yml](https://github.com/jaridewulf/BachelorThesis-Biecht/blob/main/docker-compose.yml).
+
+
+6. For initial data
+```bash
+npx prisma db seed
 ```
 
 
