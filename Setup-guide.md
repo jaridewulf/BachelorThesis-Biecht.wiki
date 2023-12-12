@@ -80,8 +80,7 @@ Go to [http://localhost:5433/](http://localhost:5433/) and log in using the deta
 npx prisma db seed
 ```
 
-
-[more info](https://github.com/jaridewulf/BachelorThesis-Biecht/blob/main/backend/readme.md)
+[make sure to migrate your schema first](https://github.com/jaridewulf/BachelorThesis-Biecht/blob/main/backend/readme.md)
 
 ## Running Projection Locally
 1. Navigate to the frontend/opinions-projector folder:
