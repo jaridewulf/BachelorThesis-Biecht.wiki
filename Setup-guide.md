@@ -153,6 +153,34 @@ Be sure to setup your Wi-Fi when creating your OS disk, this way you can connect
      python3 --version
      ```
 
+4. **Install venv**
+
+The venv module allows you to create virtual environments in Python. If it's not already installed, you can install it using the following command:
+```bash
+sudo apt-get install python3-venv
+```
+
+5. **Create a virtual environment**
+
+Navigate to your project directory and create a new virtual environment. Replace myenv with the name you want to give to your virtual environment. This stays myenv in my code.
+```bash
+python3 -m venv myenv
+```
+
+6. **Activate the virtual environment**
+
+You can activate the virtual environment using the following command:
+```bash
+source myenv/bin/activate
+```
+
+7. **Install necessary Python packages**
+
+Now you can install the necessary Python packages using pip. Make sure your virtual environment is activated before you install the packages.
+```bash
+pip install pygame scipy sounddevice pydub
+```
+
 ## Rotary Dial Wiring
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/bb9e7057-07a0-454d-bf50-4a315b7a7ca7)
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/ce873f80-73d9-42c7-810f-8f90fd5fb7cc)
