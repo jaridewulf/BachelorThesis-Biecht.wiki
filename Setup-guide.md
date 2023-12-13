@@ -178,7 +178,13 @@ source myenv/bin/activate
 
 Now you can install the necessary Python packages using pip. Make sure your virtual environment is activated before you install the packages.
 ```bash
-pip install pygame scipy sounddevice pydub
+pip install pygame scipy sounddevice pydub gpiozero
+```
+
+8. **Run program**
+Change with correct path
+```bash
+SDL_AUDIODRIVER=pulse /home/YourDeviceName/BachelorThesis-Biecht/phone/myenv/bin/python phone.py
 ```
 
 ## Rotary Dial Wiring
