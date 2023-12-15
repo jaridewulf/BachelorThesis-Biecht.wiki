@@ -110,6 +110,9 @@ I've also tried to hook up the original horn to the telephone but the components
 
 ![IMG_4788](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/957fa5e1-7235-43ca-8af2-073badc3bd92)
 
+### Phone horn
+Since the original horn of the rotary phone was no longer working, I've opted to buy an [aux-powered phone horn](https://www.amazon.nl/dp/B0C4G3CFTM/ref=pe_28126711_487102941_TE_SCE_dp_1). For this the progress to test the phone horn was easier; as simple as plugging the aux in. Sadly, this means I've wasted some time trying to get the old phone to work and soldering the cables. This process also taught me that soldering tiny cables is extremely difficult.
+
 ### Python
 The Raspberry Pi uses Python. It has an easy implementation to read the GPIO pins of the rotary dial I used. Python itself uses more packages to convert the pin data to usable, readable data. The package I've opted to use is [gpiozero](https://gpiozero.readthedocs.io/en/latest/) which works perfectly with the Raspberry Pi 4. At first, I was using a Raspberry Pi 5 but this had problems with running gpiozero in a virtual environment.
 
