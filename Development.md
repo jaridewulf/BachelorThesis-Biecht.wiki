@@ -88,7 +88,10 @@ To save my audio files I went to look at AWS and their S3 buckets. The pay-as-yo
 I built my API using Node.js, [Express.js](https://expressjs.com/), and [Prisma](https://www.prisma.io/). Node.js handled server-side code, [Express.js](https://expressjs.com/) managed web requests, and [Prisma](https://www.prisma.io/) simplified database interactions. Together, they made the development process straightforward and manageable.
 
 ### [Docker](https://www.docker.com/)
-Docker allows me to package my entire application and its dependencies into a container, ensuring consistent behavior across different environments. It provides a consistent development environment. 
+Docker allows me to package my entire application and its dependencies into a container, ensuring consistent behavior across different environments. It provides a consistent development environment. This also means the client won't have to set up a whole new environment when switching hosts but simply run `docker compose up`.
+
+### [Hetzner](https://www.hetzner.com/)
+The deployment of the Docker container (including the Node.js server) was then done on Hetzner. Hosting a server here with 2GB of RAM and 20GB of data storage costs only €3.98. It will take some time till the 20GB is full since the Hetzener server only stores objects with links to the sound files which are hosted on AWS S3 buckets.
 
 ## Infrastructure
 ### [Terraform](https://www.terraform.io/)
@@ -98,6 +101,18 @@ _Terraform is an infrastructure as code tool that enables you to safely and pred
 ### OS
 I am currently using Raspberry Pi Imager because the client would like to add a display later on in the process. I've set up SSH keys during the installation which means I don't need to currently hook up a display to it and provide input and read output over the network.
 
-### Python
-The Raspberry Pi uses Python. It has an easy implementation to read the GPIO pins of the rotary dial I used. Python itself uses more packages to convert the pin data to usable, readable data. The package I've opted to use is [gpiozero](https://gpiozero.readthedocs.io/en/latest/) which works perfectly with the Raspberry Pi 5.
+### GPIO pins
+To hook up different components to my Raspberry Pi I've used the rotary dial which consists of 4 wires. Two ground wires, a wire (red) to check if the dial is counting, and a wire (orange) to check how many pulses have passed.
 
+Also seen in the picture is a green wire and a gray one, the gray one is connected to ground and the green one connects to pin 26. This is a button connected to a mechanism in the telephone to check if the horn is laid upon the telephone.
+
+I've also tried to hook up the original horn to the telephone but the components were faulty. This resulted in me buying an aux handheld telephone horn which I then connected to my Raspberry Pi.
+
+![IMG_4788](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/957fa5e1-7235-43ca-8af2-073badc3bd92)
+
+### Python
+The Raspberry Pi uses Python. It has an easy implementation to read the GPIO pins of the rotary dial I used. Python itself uses more packages to convert the pin data to usable, readable data. The package I've opted to use is [gpiozero](https://gpiozero.readthedocs.io/en/latest/) which works perfectly with the Raspberry Pi 4. At first, I was using a Raspberry Pi 5 but this had problems with running gpiozero in a virtual environment.
+
+The packages run inside a virtual environment. This means the packages don't have to be installed systemwide. By providing a bash command (envrun.sh) with my phone folder the user doesn't have to set up the environment manually, install the packages, and run the program.
+
+The packages I've used are pygame, scipy, sounddevice, pydub, gpiozero, boto3 and botocore.
