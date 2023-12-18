@@ -66,9 +66,9 @@ For [this project](https://www.instructables.com/Raspberry-Pi-in-Rotary-Phone/) 
 * €20 Paint and other items
 * €20 Pedestal
 
-#### Monthly **€21**
+#### Monthly **€5**
 * €1 AWS per phone
-* €20 AWS Hosting
+* €5 AWS Hosting
 
 # Used tech
 ## Front-end
