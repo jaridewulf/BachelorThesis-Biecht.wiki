@@ -276,7 +276,7 @@ A visual representation of feedback is **projected at the corresponding authorit
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/6ad3f98a-f72b-4e96-a618-fc8e240c1443)
 
 ## Kortrijk site
-A mock-up in the site of Kortrijk per request of the client.
+A mock-up on the site of Kortrijk per request of the client.
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/33d0f390-d797-4cb0-b8b7-1e9ef37a1cbe)
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/c4e232ab-387e-4738-bc8c-b55311c98cb1)
 
