@@ -72,26 +72,45 @@ For [this project](https://www.instructables.com/Raspberry-Pi-in-Rotary-Phone/) 
 
 # Used tech
 ## Front-end
-### Projection
+### [Projection](https://projection-debiecht.jaridewulf.be/)
 React was chosen as a framework to help with my front-end. I've used React in plenty of projects and like how I can easily style components in it. You can put the styling, logic, and rendering all in one place. It also has a huge community meaning it's easy to find people who have had the same problem as you. Since data will be constantly updated it's also needed to trigger a re-render without re-loading the whole page, which can be done using react.
 
-### Blobs
+#### Blobs
 I tried some packages for my blobs to help me display my data points and make them curve. I took inspiration from [Blobmaker](https://www.blobmaker.app/). They used D3 radar charts (also known as spider charts). To integrate this into my app I went and looked at some packages I came across chart.js. I tried to implement this but I wasn't able to change my tension.
 
-Then I came across [react-svg-curve](https://github.com/pomber/react-svg-curve) which made me able to easily change the tension points. This way I could display how positive or negative the feedback is. More tense means more negative.
+Then I came across [react-svg-curve](https://github.com/pomber/react-svg-curve) which made me change the tension points easily. This way I could display how positive or negative the feedback is. More tense means more negative.
+
+#### Cons
+You can't put much styling on the blob itself. No gradients or anything like that, just a fill where you can change the opacity.
+
+### [Dashboard](https://debiecht.jaridewulf.be/)
+For my dashboard, I used react-router-dom to fetch data depending on which department is selected. This loads the feedback given for that department and updates the pie chart. For the piechart I used [recharts](https://recharts.org/en-US/).
+
+#### Difficulties
+While using react-router-dom I tried passing the name of the corresponding department trough the link. This didn't work as intended and I had to do a workaround.
 
 ## Back-end
 ### [AWS S3](https://aws.amazon.com/s3/)
 To save my audio files I went to look at AWS and their S3 buckets. The pay-as-you-go pricing model means that you won't be paying too much. Setting it up is fairly easy, especially when using Terraform, which makes it a great choice for my project. I've had a pre-existing knowledge of AWS S3 buckets since I used it for one of my Devine courses (integration 4). 
 
 ### [Node.js](https://nodejs.org/)
-I built my API using Node.js, [Express.js](https://expressjs.com/), and [Prisma](https://www.prisma.io/). Node.js handled server-side code, [Express.js](https://expressjs.com/) managed web requests, and [Prisma](https://www.prisma.io/) simplified database interactions. Together, they made the development process straightforward and manageable.
+I built [my API](https://api-debiecht.jaridewulf.be/) using Node.js, [Express.js](https://expressjs.com/), and [Prisma](https://www.prisma.io/). Node.js handles server-side code, Express.js manages web requests, and Prisma simplifies database interactions. Together, they made the development process straightforward and manageable.
 
+### Difficulties
+Setting up an API with Node.js, Prisma and Express wasn't as easy as I thought. Figuring out how to make connections between the different tables, to seed items I had to create two different files, and making changes to the database once it was created gave me some difficulties.
+
+## Hosting
 ### [Docker](https://www.docker.com/)
-Docker allows me to package my entire application and its dependencies into a container, ensuring consistent behavior across different environments. It provides a consistent development environment. This also means the client won't have to set up a whole new environment when switching hosts but simply run `docker compose up`.
+Docker allows me to package my entire application and its dependencies into a container, ensuring consistent behavior across different environments. It provides a consistent development environment. This also means the client won't have to set up a whole new environment when switching hosts but simply run `docker compose up` after installing Docker on the server.
 
 ### [Hetzner](https://www.hetzner.com/)
 The deployment of the Docker container (including the Node.js server) was then done on Hetzner. Hosting a server here with 2GB of RAM and 20GB of data storage costs only €3.98. It will take some time till the 20GB is full since the Hetzener server only stores objects with links to the sound files which are hosted on AWS S3 buckets.
+
+### [Cloudflare](https://www.cloudflare.com/)
+Together with [Traefik](https://traefik.io/) (reverse proxy) Cloudlare handles the routing to the applications running on my Hetzner server. This means you can surf to [debiecht.jaridewulf.be](https://debiecht.jaridewulf.be/) instead of having to surf to [49.12.236.9:3001](http://49.12.236.9:3001/). The domain name is still registered on Combell but through the use of nameservers I can route everything through Cloudflare. Using Cloudflare also offers an SSL certificate for backend and front-end. As well as a lot more security precautions such as DDoS protection.
+
+### Difficulties
+Hosting a Docker container with different images wasn't easy. Much trial and error was needed to eventually run the container with the applications. Once this was done I was faced with another struggle, routing the applications through Cloudflare. Setting up the Cloudflare nameserver was fairly easy compared to the Traefik setup. Making sure the right certificates are set, the right entry points etc. I have to thank ChatGPT for helping me with the setup.
 
 ## Infrastructure
 ### [Terraform](https://www.terraform.io/)
@@ -110,12 +129,27 @@ I've also tried to hook up the original horn to the telephone but the components
 
 ![IMG_4788](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/957fa5e1-7235-43ca-8af2-073badc3bd92)
 
+#### Difficulties
+When I first started the project I was using a Raspberry Pi 5. It just came out and I thought it was a good idea. I learned that using brand-new tech isn't always a good idea. Some documentation was not available, certain packages wouldn't work and I had a hard time accessing my GPIO pins while running a virtual environment. I'm glad a friend of mine lent me his Raspberry Pi 4 and I got it to work.
+
+The rotary dial is something I didn't get to work consistently. The pulses aren't detected properly, sometimes turning 2 on the dial gives of 42 pulses and sometimes 16. This wouldn't be a problem if for example 3 didn't return 40 sometimes meaning there is no way to consistently detect the correct pulses with the corresponding number. This is the only thing I struggled with throughout my whole project. My teacher recommended using an Arduino but I did not get to test this out.
+
 ### Phone horn
 Since the original horn of the rotary phone was no longer working, I've opted to buy an [aux-powered phone horn](https://www.amazon.nl/dp/B0C4G3CFTM/ref=pe_28126711_487102941_TE_SCE_dp_1). For this the progress to test the phone horn was easier; as simple as plugging the aux in. Sadly, this means I've wasted some time trying to get the old phone to work and soldering the cables. This process also taught me that soldering tiny cables is extremely difficult.
 
 ### Python
-The Raspberry Pi uses Python. It has an easy implementation to read the GPIO pins of the rotary dial I used. Python itself uses more packages to convert the pin data to usable, readable data. The package I've opted to use is [gpiozero](https://gpiozero.readthedocs.io/en/latest/) which works perfectly with the Raspberry Pi 4. At first, I was using a Raspberry Pi 5 but this had problems with running gpiozero in a virtual environment.
+The Raspberry Pi uses Python. It has an easy implementation to read the GPIO pins of the rotary dial I used. Python itself uses more packages to convert the pin data to usable, readable data. I've opted to use the package [gpiozero](https://gpiozero.readthedocs.io/en/latest/), which works perfectly with the Raspberry Pi 4. At first, I was using a Raspberry Pi 5 but this had problems with running gpiozero in a virtual environment.
 
 The packages run inside a virtual environment. This means the packages don't have to be installed systemwide. By providing a bash command (envrun.sh) with my phone folder the user doesn't have to set up the environment manually, install the packages, and run the program.
 
 The packages I've used are pygame, scipy, sounddevice, pydub, gpiozero, boto3 and botocore.
+
+#### Difficulties
+Python was a language I'd never used before. I had no idea how to set up a virtual environment or why I would even do this. After some exploration, I concluded this is a good thing to have. This later made me realize I was committing to much to my repository as well thus I had to update my .gitignore.
+
+## Opportunities
+### Near
+Soon some small things could still be implemented. These include an autoexec when the Pi launches, a responsive dashboard, and a light that indicates if the phone is ready to use and is connected to the internet. 
+
+### Far
+In the far future there are some other functionalities could be added. Communication between the server and projection through the use of WebSockets so the projection adds data points in real time. A private dashboard for personnel of the city of Kortrijk, this way they can follow up on the feedback made by the inhabitants of Kortrijk.
