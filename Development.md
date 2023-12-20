@@ -149,7 +149,7 @@ Python was a language I'd never used before. I had no idea how to set up a virtu
 
 ## Opportunities
 ### Near
-Soon some small things could still be implemented. These include an autoexec when the Pi launches, a responsive dashboard, and a light that indicates if the phone is ready to use and is connected to the internet. 
+Soon some small things could still be implemented. These include an autoexec when the Pi launches, a responsive dashboard, and a light that indicates if the phone is ready to use and is connected to the internet. And most importantly, a working dial.
 
 ### Far
 In the far future there are some other functionalities could be added. Communication between the server and projection through the use of WebSockets so the projection adds data points in real time. A private dashboard for personnel of the city of Kortrijk, this way they can follow up on the feedback made by the inhabitants of Kortrijk.
