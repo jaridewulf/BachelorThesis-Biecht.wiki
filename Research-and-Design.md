@@ -271,3 +271,12 @@ A visual representation of feedback is **projected at the corresponding authorit
 
 ## Dashboard
 ![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/6ad3f98a-f72b-4e96-a618-fc8e240c1443)
+
+# Finished products
+My designs were changed after some further exploration into the Kortrijk style guide. I'm now using the correct colors and font, not cutting off the logo as prohibited in the style guide. Also for the department colors I chose colors out of Kortrijk's style guide.
+## [Projection](https://projection-debiecht.jaridewulf.be/)
+![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/73de0083-1cf0-4b55-993f-b5001acfcb9b)
+
+## [Dashboard](https://debiecht.jaridewulf.be/)
+![image](https://github.com/jaridewulf/BachelorThesis-Biecht/assets/72047328/00177854-a829-47a5-80a7-4f6e9161dbe7)
+
